@@ -5,57 +5,55 @@
     z-index: 1000;
     width: 100%;
     height: 50px;
-    margin: 0;
     display: flex;
 }
 
 body {
-    padding-top: 90px;
+    padding-top: 50px;
 }
 
 .box-top {
     width: 100%;
     min-width: 1350px;
+    height: 100%;
     background-color: #232322;
-    padding: 20px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
 }
 
-.box-top-right {}
-
 .top-ui {
-    margin-bottom: 40px;
     width: 100%;
     min-width: 800px;
-    height: 50px;
     list-style: none;
     margin: 0;
     padding: 0;
     display: flex;
     justify-content: flex-end;
     align-items: center;
+    gap: 16px;
 }
 
 .top-ui li {
-    margin-bottom: 60px;
     width: 10%;
     min-width: 50px;
-    margin: 0 0px;
+    margin: 0;
     text-align: center;
-    display: block;
 }
 
 .top-ui li:first-child {
-    margin-bottom: -15px;
     margin-right: auto;
 }
 
 .top-ui a {
-    margin-bottom: 40px;
     color: rgb(255, 255, 255);
     text-decoration: none;
     font-size: 18px;
-    display: inline-block;
     line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
 }
 
 .top-ui a:hover {
@@ -64,14 +62,9 @@ body {
 
 .top-ui img {
     height: 40px;
-    margin-top: 5px;
-    padding: 0;
-    display: inline;
-    position: relative;
-    top: -10px;
+    display: block;
 }
 
-/* ========== 中屏（平板/窄窗口）适配：解除 PC 端固定最小宽度，避免横向溢出 ========== */
 @media (max-width: 1350px) {
     .box-top {
         min-width: unset;
@@ -82,25 +75,25 @@ body {
     }
 }
 
-/* ========== 手机端导航栏适配 ========== */
 @media (max-width: 768px) {
     body {
-        padding-top: 60px;
+        padding-top: 44px;
+    }
+
+    .top-bar {
+        height: 44px;
     }
 
     .box-top {
         min-width: unset;
-        padding: 8px 8px;
+        padding: 0 8px;
     }
 
     .top-ui {
         min-width: unset;
-        flex-wrap: nowrap;
         justify-content: flex-end;
-        gap: 0;
-        height: auto;
+        gap: 4px;
         align-items: center;
-        margin: 0;
     }
 
     .top-ui li {
@@ -116,16 +109,11 @@ body {
 
     .top-ui a {
         font-size: 13px;
-        margin: 0;
         padding: 0 4px;
         line-height: 1;
     }
 
     .top-ui img {
         height: 24px;
-        margin: 0 !important;
-        padding: 0;
-        top: 0;
-        vertical-align: middle;
     }
 }

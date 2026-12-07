@@ -1,0 +1,83 @@
+@font-face {
+  font-family: "Myfont";
+  src: url("../font/fusion-pixel-12px-monospaced-ja.ttf");
+  font-weight: bold;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Myfont", sans-serif;
+  background-color: #838383;
+  background-image: url("../image/zhishaoyuBG.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+.whitebg {
+  max-width: 1200px;
+  margin: 40px auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 60px;
+  background: rgb(255, 255, 255);
+  padding: 40px;
+}
+
+.whitebg .content {
+  width: 100%;
+}
+
+.whitebg h1 {
+  text-align: left;
+}
+
+.whitebg p {
+  margin-bottom: 12px;
+}
+
+hr {
+  border: none;
+  height: 3px;
+  background: #333;
+  margin: 20px 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .whitebg {
+    margin: 16px auto;
+    padding: 16px;
+  }
+
+  .whitebg h1 {
+    font-size: 24px;
+  }
+
+  .whitebg p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
